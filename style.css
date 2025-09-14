@@ -1,0 +1,220 @@
+/* ===============================
+   RESET
+   =============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===============================
+   HEADER (TOP RIBBON)
+   =============================== */
+header {
+    background: #1d4e89; /* Dark blue */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 80px;   /* slightly bigger */
+    height: auto;  /* keeps proportions */
+    margin-right: 10px;
+}
+
+.header-left h1 {
+    font-size: 1.8rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background: #468faf; /* Highlight */
+}
+
+/* ===============================
+   MAIN CONTENT (TEXT + IMAGES)
+   =============================== */
+.content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    gap: 30px;
+}
+
+.content-left {
+    flex: 2; /* 2/3 width */
+}
+
+
+.content-right {
+    flex: 1; /* 1/3 width */
+    position: sticky;
+    top: 20px; /* starts sticking 20px below the top */
+    align-self: flex-start;
+}
+
+.content-right img {
+    width: 100%;
+    border: 2px solid #e6f0ff;
+    border-radius: 8px;
+    margin-bottom: 20px; /* spacing between images */
+}
+
+/* Titles hierarchy */
+.content-left h1 {
+    color: #1d4e89;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #468faf;
+    font-size: 1.2rem;
+    margin-top: -10px;   /* pulls subtitle closer to the title */
+    margin-bottom: 15px; /* keeps space before the first paragraph */
+    font-style: italic;
+}
+
+/* Section Headings (reuse style) */
+.why, .done, .comesin {
+    font-size: 1.5rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #1d4e89;
+}
+
+.content-left p {
+    margin-bottom: 15px; /* spacing between paragraphs */
+}
+
+.share {
+    font-size: 1.2rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Social media icons */
+.social-icons a {
+    margin-right: 10px;
+    font-size: 1.5rem;
+    color: #1d4e89;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #468faf;
+}
+
+/* ===============================
+   FOOTER (BOTTOM RIBBON)
+   =============================== */
+footer {
+    background: #16324f;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.footer-left p {
+    font-size: 0.9rem;
+}
+
+.footer-left a {
+    color: #aad4ff;
+    text-decoration: none;
+}
+
+.footer-left a:hover {
+    text-decoration: underline;
+}
+
+.footer-right p {
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+/* Remove default browser spacing */
+html, body {
+    height: 100%;
+    margin: 0; /* removes white space around body */
+    padding: 0;
+}
+
+/* Ensure footer always sits at the bottom */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; /* pushes footer down */
+}
+
+footer {
+    margin-top: 0; /* remove extra margin */
+}
+
+/* Data Table Styles */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0; /* space above and below */
+    font-size: 0.95rem;
+    background: #f9fcff; /* very light blue background */
+    border: 2px solid #468faf;
+    border-radius: 6px;
+    overflow: hidden; /* makes corners rounded properly */
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.data-table th {
+    background: #1d4e89; /* dark blue header */
+    color: white;
+    font-weight: bold;
+}
+
+.data-table tr:nth-child(even) {
+    background: #f0f6fc; /* alternating row color */
+}
